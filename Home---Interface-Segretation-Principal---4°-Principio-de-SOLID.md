@@ -4,7 +4,7 @@
 
 >  “Haz interfaces que sean específicas para un tipo de cliente”
 
-## USO E IMPLEMENTACIÓN DEL PRINCIPIO DE INTEFACES SEGREGACIÓN EN JAVA
+## USO E IMPLEMENTACIÓN DEL PRINCIPIO DE SEGREGACIÓN INTERFACES  EN JAVA
 
 **¿Qué es una interfaz en JAVA?**
 
